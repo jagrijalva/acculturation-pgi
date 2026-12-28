@@ -1,0 +1,6 @@
+# Only explicitly reviewed public code and documentation belong in this repository.
+*
+!/.gitignore
+!/README.md
+!/cmps-2016.R
+!/lns-2006.R
